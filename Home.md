@@ -10,5 +10,5 @@ Welcome to the EmuTOS wiki!
 * [Documentation](https://github.com/emutos/emutos/tree/master/doc)
 * [This wiki](https://github.com/emutos/emutos/wiki)
 * [Sources](https://github.com/emutos/emutos)
-* [Download releases](https://sourceforge.net/projects/emutos/files/emutos/) - official and stable binaries
+* [Download releases](https://sourceforge.net/projects/emutos/files/emutos/) - official, stable binaries
 * [Download snapshots](https://sourceforge.net/projects/emutos/files/snapshots/) - current development binaries
