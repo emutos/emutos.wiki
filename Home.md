@@ -5,6 +5,7 @@ Welcome to the EmuTOS wiki!
 * [Mailing list](https://lists.sourceforge.net/lists/listinfo/emutos-devel) - general and development discussions
 * [Issues](https://github.com/emutos/emutos/issues) - bug reports, feature requests
 * [Facebook Page](https://sourceforge.net/p/emutos/facebook/)
+* [Open Hub Project](https://www.openhub.net/p/emutos) - open source software analytics
 * [Documentation](https://github.com/emutos/emutos/tree/master/doc)
 * [This wiki](https://github.com/emutos/emutos/wiki)
 * [Sources](https://github.com/emutos/emutos)
