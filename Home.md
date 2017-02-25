@@ -1,6 +1,6 @@
 Welcome to the EmuTOS wiki!
 
-* [Main web site](http://emutos.sourceforge.net/)
+* [EmuTOS website](http://emutos.sourceforge.net/)
 * [SourceForge Project](https://sourceforge.net/projects/emutos/) - mailing list and downloads
 * [Mailing list](https://lists.sourceforge.net/lists/listinfo/emutos-devel) - general and development discussions
 * [Issues](https://github.com/emutos/emutos/issues) - bug reports, feature requests
